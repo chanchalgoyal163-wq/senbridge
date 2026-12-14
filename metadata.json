@@ -1,0 +1,10 @@
+{
+  "name": "Remix SENbridge",
+  "description": "SEN support, made simple. An AI-powered support platform for parents and carers of children with Special Educational Needs and Disabilities (SEND) in England.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

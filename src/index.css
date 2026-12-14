@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --sb-teal: #2A9D8F;
+  --sb-teal-dark: #1E776C;
+  --sb-yellow: #F4C95D;
+  --sb-bg: #FAF8F3;
+  --sb-card: #FFFFFF;
+  --sb-text: #1F2937;
+  --sb-muted: #6B7280;
+  --sb-sos: #E63946;
+  --sb-font: "Nunito", "Noto Sans", "Noto Sans SC", "Noto Sans JP", "Noto Sans KR", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+}
+
+html,
+body {
+  font-family: var(--sb-font);
+  color: var(--sb-text);
+  margin: 0;
+  padding: 0;
+}
+
+/* Text size accessibility toggle */
+.senbridge-large-text {
+  font-size: 116%;
+}
+
+.senbridge-large-text h1 {
+  font-size: 28px;
+}
+
+.senbridge-large-text p,
+.senbridge-large-text button,
+.senbridge-large-text input,
+.senbridge-large-text textarea {
+  line-height: 1.55;
+}
+
+/* Easy Read mode increases breathing room and letter clarity */
+.senbridge-easy-read {
+  letter-spacing: 0.015em;
+  line-height: 1.65;
+}
+
+.senbridge-easy-read .sb-card {
+  border: 2px solid #2A9D8F26;
+}
+
+/* Calm scrollbars inside phone viewport */
+.sb-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.sb-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Focus ring for WCAG AA keyboard accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #2A9D8F;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
